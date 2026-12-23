@@ -30,3 +30,7 @@ You can download it from:
   (or any other mirror you prefer)
 
 After download, place the CSV files into the `data/` folder before running the app.
+
+## Authors
+- Mahum Siddiqui (@mahumsiddiqui2806)
+- Saniya Fatima (@saniya-learning)
